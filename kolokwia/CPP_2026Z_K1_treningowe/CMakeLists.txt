@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.20)
+project(kolokwium)
+
+macro(defProblem name source)
+  add_executable("${name}" "${source}" "src/tests_main.cpp")
+  set_target_properties("${name}" PROPERTIES CXX_STANDARD 23)
+  target_include_directories("${name}" PUBLIC include)
+  if(MINGW)
+    target_link_libraries("${name}" "-lstdc++exp")
+  endif()
+endmacro()
+
+defProblem(zad1 src/zad1.cpp)
+defProblem(zad2 src/zad2.cpp)
+defProblem(zad3 src/zad3.cpp)
+defProblem(zad4 src/zad4.cpp)
+defProblem(zad5 src/zad5.cpp)

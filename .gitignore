@@ -1,0 +1,24 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# IDE / tooling
+.cache/
+.vscode/
+.idea/
+.vs/
+compile_commands.json
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+
+# Lab executables built in place (g++ labN.cpp -o labN)
+laby/*/lab[0-9]
+laby/*/lab[0-9][0-9]
